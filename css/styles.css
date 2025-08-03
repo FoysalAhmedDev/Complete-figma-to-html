@@ -1,0 +1,299 @@
+/* ........................all common css start...................... */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+  box-sizing: border-box;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  line-height: 0.8;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 1140px;
+  margin: 0px auto;
+}
+/* ........................all common css end...................... */
+
+/* ........................header part start...................... */
+#headerPart {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 0px;
+  width: 100%;
+}
+.logoMenu {
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu ul {
+  display: flex;
+  align-items: center;
+}
+.menu ul li a {
+  padding: 0px 35px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #474747;
+}
+.menu ul li .btn {
+  padding: 10px 20px;
+  background-color: #fd6e0a;
+  border-radius: 5px;
+  color: #fff;
+}
+/*--------------------header part end---------------------*/
+
+/*-------------------banner part start--------------------*/
+#bannerPart {
+  padding-top: 450px;
+  padding-bottom: 185px;
+  background-image: url(../images/banner.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.bannerText h4 {
+  font-size: 46px;
+  font-weight: 600;
+  color: #474747;
+}
+.bannerText h1 {
+  font-size: 85px;
+  font-weight: 700;
+  color: #181818;
+  padding-top: 30px;
+  padding-bottom: 35px;
+}
+.bannerText p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #757575;
+  line-height: 30px;
+  width: 585px;
+}
+.bannerText a {
+  padding: 15px 20px;
+  background-color: #fd6e0a;
+  color: #fff;
+  margin-top: 20px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid #fd6e0a;
+  transition: 0.4s;
+}
+.bannerText a:hover {
+  background-color: transparent;
+  color: #fd6e0a;
+}
+.resumeBtn {
+  text-align: center !important;
+}
+/*--------------------banner part end---------------------*/
+
+/*-------------------about part start--------------------*/
+#aboutPart {
+  padding: 130px;
+}
+.aboutContent {
+  padding: 130px 155px;
+  background-color: #fff8f3;
+  text-align: center;
+}
+.aboutContent h3 {
+  font-size: 35px;
+  font-weight: 700;
+  color: #181818;
+  padding-bottom: 20px;
+}
+.aboutContent p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #757575;
+  line-height: 30px;
+}
+.contactDetails {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+/*--------------------about part end---------------------*/
+
+/*------------------- service part start--------------------*/
+#servicePart {
+  padding-bottom: 140px;
+}
+.serviceHead {
+  text-align: center;
+}
+.serviceHead h3 {
+  font-size: 35px;
+  color: #181818;
+  font-weight: 700;
+}
+.serviceHead p {
+  font-size: 18px;
+  color: #757575;
+  font-weight: 400;
+  line-height: 30px;
+  padding: 20px 118px;
+}
+.serviceFlex {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+.serviceItem {
+  width: 23%;
+  padding: 30px;
+  box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.4);
+}
+.serviceItem h3 {
+  padding: 20px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #181818;
+}
+.serviceItem p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #757575;
+  line-height: 28px;
+  width: 195px;
+}
+/*-------------------- service part end---------------------*/
+
+/*-------------------resume part start--------------------*/
+#resumePart {
+  padding-bottom: 115px;
+}
+.resumeHead {
+  text-align: center;
+}
+.resumeHead h3 {
+  font-size: 35px;
+  font-weight: 700;
+  color: #181818;
+  padding-bottom: 113px;
+}
+.resumeFlex {
+  display: flex;
+  justify-content: space-between;
+}
+.resumeLeft {
+  width: 48%;
+}
+.resumeLeft h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #474747;
+}
+.resumeRight {
+  width: 48%;
+}
+.resumeRight h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #474747;
+}
+.resumeItem {
+  border-bottom: 1px solid #d1d1d1;
+  padding-bottom: 20px;
+}
+.resumeItem h3 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #474747;
+  padding-top: 25px;
+}
+.resumeItem h4 {
+  font-size: 20px;
+  color: #757575;
+  font-weight: 600px;
+  padding-top: 15px;
+  padding-bottom: 20px;
+}
+.resumeItem p {
+  font-size: 16px;
+  line-height: 28px;
+  color: #757575;
+  font-weight: 400;
+}
+.bbn {
+  border-bottom: none !important;
+}
+/*--------------------resume part end---------------------*/
+/*-------------------Footer part start--------------------*/
+#footerPart {
+  background-color: #fff8f3;
+}
+.footerFlex {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 115px;
+  padding-bottom: 130px;
+}
+.footerLeft {
+  width: 50%;
+}
+.footerLeft h3 {
+  font-size: 35px;
+  color: #181818;
+  font-weight: 700;
+}
+.footerLeft p {
+  font-size: 16px;
+  color: #474747;
+  font-weight: 400;
+  line-height: 28px;
+  padding: 20px 0px;
+}
+.tomato {
+  color: #fd6e0a;
+  font-size: 25px;
+}
+.pd {
+  margin: 0px 35px;
+}
+.footerRight {
+  width: 40%;
+}
+.myInput {
+  display: block;
+  padding: 18px 349px 18px 30px;
+  margin: 20px 0px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+}
+.myInput::placeholder {
+  color: #302c2c;
+}
+.contactUs button {
+  padding: 15px 20px;
+  background-color: #fd6e0a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  font-weight: 700;
+}
+/*--------------------Footer part end---------------------*/
